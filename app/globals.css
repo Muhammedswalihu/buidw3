@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  @apply bg-graphite text-white antialiased;
+}
+
+a {
+  @apply underline underline-offset-4 decoration-white/30 hover:decoration-white/70;
+}
